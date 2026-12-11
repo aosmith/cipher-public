@@ -179,6 +179,10 @@ body {
   height: 1.1em;
   width: auto;
   image-rendering: pixelated;
+  /* The lock's weight is in its body, which sits low: lift it slightly so it
+     balances optically with the text */
+  position: relative;
+  top: -0.18em;
 }
 
 .brand-name {
