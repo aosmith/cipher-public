@@ -1,7 +1,7 @@
 {
-  "version": "0.4.4",
+  "version": "0.4.5",
   "downloads": {
-    "android": "https://github.com/aosmith/cipher/releases/download/v0.4.4/Cipher_0.4.4_android.apk",
+    "android": "https://github.com/aosmith/cipher/releases/download/v0.4.5/Cipher_0.4.5_android.apk",
     "default": "https://github.com/aosmith/cipher/releases/latest"
   }
 }
