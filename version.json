@@ -1,7 +1,10 @@
 {
   "version": "0.4.7",
   "downloads": {
+    "page": "https://cipher.social/download.html",
     "android": "https://github.com/aosmith/cipher/releases/download/v0.4.7/Cipher_0.4.7_android.apk",
+    "linux": "https://github.com/aosmith/cipher/releases/download/v0.4.7/Cipher_0.4.7_arm64.deb",
+    "linux_rpm": "https://github.com/aosmith/cipher/releases/download/v0.4.7/Cipher-0.4.7-1.aarch64.rpm",
     "default": "https://github.com/aosmith/cipher/releases/latest"
   }
 }
